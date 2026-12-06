@@ -1,0 +1,6 @@
+# 자주 틀리는 단어 => 맞는 단어  (copy this file to words.txt and edit)
+# One rule per line: wrong => right
+듐 => 듄
+듐2 => 듄2
+아이 맥스 => 아이맥스
+클로드 코드 => Claude Code
